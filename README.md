@@ -1,3 +1,5 @@
+> **This repository is archived.** Development of the client for the EBRAINS Neuromorphic Computing Platform has moved to https://gitlab.ebrains.eu/neuromorphic/python-client. The client is published on PyPI as [`ebrains-neuromorphic-platform`](https://pypi.org/project/ebrains-neuromorphic-platform/), previously `hbp-neuromorphic-platform`. Please open issues and merge requests there.
+
 # Client software for the EBRAINS Neuromorphic Computing Platform, developed by the Human Brain Project
 
 
